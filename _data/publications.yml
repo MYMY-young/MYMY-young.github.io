@@ -1,4 +1,13 @@
 main:
+  - title: "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?"
+    authors: <strong>Minyoung Lee</strong>, Zhanpeng Luo, Jaehyeon Son, Crimson Stambaugh, Chuning Zhu, Haoquan Fang, Ranjay Krishna, Zsolt Kira, Junsuk Choe, Jaemin Cho
+    conference_short: Preprint
+    conference: Preprint.
+    pdf: https://arxiv.org/abs/2612.08887
+    code: https://github.com/MYMY-young/DemoShift-Bench
+    page: https://demoshift.github.io
+    image: ./assets/img/publications/DemoShift.png
+
   - title: "Inserting Random Tokens at the Tail: A Simple Training-Free Input Perturbation for LVLMs"
     authors: Jimin Hong, <strong>Minyoung Lee</strong>, Junsuk Choe
     conference_short: Preprint
